@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [1079-letter-tile-possibilities](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1079-letter-tile-possibilities) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1496-path-crossing](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1496-path-crossing) |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 ## String
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1219-path-with-maximum-gold](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1219-path-with-maximum-gold) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1480-running-sum-of-1d-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1480-running-sum-of-1d-array) |
 | [1583-count-unhappy-friends](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1583-count-unhappy-friends) |
 ## Dynamic Programming
@@ -273,4 +275,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2076-process-restricted-friend-requests) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
