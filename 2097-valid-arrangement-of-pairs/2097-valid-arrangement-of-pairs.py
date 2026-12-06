@@ -9,15 +9,14 @@ class Solution:
             graph[u].append(v)
             outdegree[u] += 1
             indegree[v] += 1
-        print(graph)
+        
         start = pairs[0][0]
-        print(f"outgoing:- {outdegree}")
-        print(f"incoming:- {indegree}")
+        
         for node in outdegree:
             if outdegree[node] - indegree[node] == 1:
                 start = node
                 break
-        print(start)
+      
         result = []
 
         def dfs(node):
@@ -26,7 +25,7 @@ class Solution:
                 dfs(next_node)
             result.append(node)
 
-        print(f"result {result}")
+      
         dfs(start)
 
         result.reverse()
