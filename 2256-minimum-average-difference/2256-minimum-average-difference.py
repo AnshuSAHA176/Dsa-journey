@@ -11,7 +11,7 @@ class Solution:
             left=prefix[i]//(i+1)
             right = 0 if i == n-1 else (prefix[n-1]-prefix[i])//(n-i-1)
             avg=abs(left-right)
-            print(avg)
+            
             
             if avg < min_diff:
                 min_diff = avg
