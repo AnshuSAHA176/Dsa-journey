@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1480-running-sum-of-1d-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1480-running-sum-of-1d-array) |
 | [1583-count-unhappy-friends](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1583-count-unhappy-friends) |
+| [1992-find-all-groups-of-farmland](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2295-replace-elements-in-an-array) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1992-find-all-groups-of-farmland) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2097-valid-arrangement-of-pairs) |
 ## Union-Find
 |  |
@@ -246,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0695-max-area-of-island) |
 | [1219-path-with-maximum-gold](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1219-path-with-maximum-gold) |
+| [1992-find-all-groups-of-farmland](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1992-find-all-groups-of-farmland) |
 ## Combinatorics
 |  |
 | ------- |
