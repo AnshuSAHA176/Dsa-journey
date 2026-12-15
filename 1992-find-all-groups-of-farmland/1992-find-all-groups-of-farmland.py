@@ -2,6 +2,8 @@ class Solution:
     def findFarmland(self, land: list[list[int]]) -> list[list[int]]:
         result = []
         m = len(land)
+        if m == 0:
+            return result
         n = len(land[0])
 
         def dfs(row: int, col: int, group: list):
