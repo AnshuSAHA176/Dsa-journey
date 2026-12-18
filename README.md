@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2301-match-substring-after-replacement) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0509-fibonacci-number) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Memoization
 |  |
 | ------- |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Bitmask
 |  |
 | ------- |
@@ -361,4 +364,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2301-match-substring-after-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
