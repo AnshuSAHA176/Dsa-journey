@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1202-smallest-string-with-swaps) |
 | [1496-path-crossing](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1496-path-crossing) |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2301-match-substring-after-replacement) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0283-move-zeroes) |
 | [0443-string-compression](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0443-string-compression) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3983-subsequence-after-one-replacement) |
 ## Bit Manipulation
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1480-running-sum-of-1d-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1480-running-sum-of-1d-array) |
 | [1583-count-unhappy-friends](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1583-count-unhappy-friends) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2256-minimum-average-difference) |
