@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2301-match-substring-after-replacement) |
@@ -202,11 +203,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2104-sum-of-subarray-ranges) |
 ## Breadth-First Search
 |  |
 | ------- |
