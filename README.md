@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1496-path-crossing](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1496-path-crossing) |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
+| [2262-total-appeal-of-a-string](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2301-match-substring-after-replacement) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0509-fibonacci-number) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Memoization
 |  |
