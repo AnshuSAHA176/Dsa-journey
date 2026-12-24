@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1201-ugly-number-iii) |
 ## Hash Table
@@ -382,4 +383,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
