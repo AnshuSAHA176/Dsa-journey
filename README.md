@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1201-ugly-number-iii) |
+| [3894-traffic-signal-color](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3983-subsequence-after-one-replacement) |
 ## Two Pointers
 |  |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
