@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1496-path-crossing](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1496-path-crossing) |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2301-match-substring-after-replacement) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1202-smallest-string-with-swaps) |
 | [1496-path-crossing](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1496-path-crossing) |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/AnshuSAHA176/Dsa-journey/tree/master/2262-total-appeal-of-a-string) |
